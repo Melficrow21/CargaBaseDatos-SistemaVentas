@@ -1,0 +1,12 @@
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\DataSources\customers.csv
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\DataSources\orders.csv
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\DataSources\order_details.csv
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\DataSources\products.csv
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\ProcesoETL_Ventas.exe.config
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\ProcesoETL_Ventas.exe
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\bin\Debug\ProcesoETL_Ventas.pdb
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\obj\Debug\ProcesoETL_Ventas.csproj.AssemblyReference.cache
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\obj\Debug\ProcesoETL_Ventas.csproj.CoreCompileInputs.cache
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\obj\Debug\ProcesoETL_Ventas.exe
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\obj\Debug\ProcesoETL_Ventas.pdb
+C:\Users\melfis\source\repos\ProcesoETL_Ventas\obj\Debug\ProcesoETL_Ventas.exe.config
